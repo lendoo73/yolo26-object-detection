@@ -1,0 +1,18 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+!.env.example
+
+# Downloaded/exported model weights are kept local.
+*.onnx
+*.pt
+*.engine
+*.tflite
+*.weights
+
+runs/
